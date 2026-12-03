@@ -84,7 +84,7 @@ export default function Home() {
           'Built the 17th-century Madurai Theppakulam in UE5.6 from blockout to final lighting using historical and on-site references.',
           'Modeled modular temple assets in Blender with clean UVs, LODs, Substance Painter PBR materials, and custom foliage/water shaders.',
           'Implemented Blueprints for procedural placement, vertex wind, and ambient fish AI while balancing draw calls and real-time framerates.',
-          'Created a game-ready Pandiyan warrior on MetaHuman with custom armor, clothing, Substance Painter PBR, and skin weighting.',
+          'Created a game-ready Pandiyan warrior on MetaHuman with ZBrush-sculpted armor, Marvelous Designer clothing, Substance Painter PBR, and skin weighting.',
         ]}
         image={`${WEEBLY_BASE}/uploads/1/4/8/4/148408434/published/screenshot-2025-10-14-235714.png?1760555097`}
         youtubeId="kIIVA94g4rM"

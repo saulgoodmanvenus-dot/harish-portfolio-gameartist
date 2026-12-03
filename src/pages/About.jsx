@@ -99,17 +99,17 @@ export default function About() {
           </RevealOnScroll>
           <RevealOnScroll>
             <div className="skill-card" style={{ maxWidth: '800px', margin: '0 auto 24px' }}>
-              <h3>Quexi Technologies — Senior Technical Artist</h3>
+              <h3>Quexi Technologies — Lead 3D &amp; Technical Artist</h3>
               <p style={{ color: 'var(--accent-blue)', marginBottom: '12px', fontWeight: 600 }}>
                 April 2026 – Present
               </p>
               <p>
-                Leading the design and production of a comprehensive VR BIM Inspection Platform deployed on Meta Quest 3. Designing intuitive UX/UI for multi-discipline architectural inspections with integrated voice notes and cloud synchronization, while directing the optimization pipeline for complex Revit/BIM models.
+                Modeling and texturing game-ready environments and props in Blender and 3ds Max with PBR workflows, procedural materials, and clean UV packing. Building reusable ComfyUI/Flux/ControlNet and MCP workflows for concept, material, and blockout generation before manual retopology, while optimizing standalone Unity URP environments, animated CC4 characters, lighting, LODs, and draw-call budgets.
               </p>
             </div>
 
             <div className="skill-card" style={{ maxWidth: '800px', margin: '0 auto 24px' }}>
-              <h3>Marlion Technologies — Technical Artist & 3D Generalist</h3>
+              <h3>Marlion Technologies — Senior 3D Generalist</h3>
               <p style={{ color: 'var(--accent-blue)', marginBottom: '12px', fontWeight: 600 }}>
                 April 2023 – March 2026
               </p>

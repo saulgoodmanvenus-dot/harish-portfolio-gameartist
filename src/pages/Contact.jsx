@@ -42,7 +42,7 @@ export default function Contact() {
                   <div className="contact-detail-icon">📞</div>
                   <div className="contact-detail-text" style={{ textAlign: 'left' }}>
                     <h4>Phone</h4>
-                    <p><a href="tel:8667219624">8667219624</a></p>
+                    <p><a href="tel:+918825521685">+91 8825521685</a></p>
                   </div>
                 </div>
 
@@ -58,7 +58,7 @@ export default function Contact() {
                   <div className="contact-detail-icon">💼</div>
                   <div className="contact-detail-text" style={{ textAlign: 'left' }}>
                     <h4>Current Role</h4>
-                    <p>Senior 3D Game Artist at Quexi Technologies</p>
+                    <p>Lead 3D &amp; Technical Artist at Quexi Technologies</p>
                   </div>
                 </div>
               </div>
