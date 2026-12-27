@@ -50,7 +50,7 @@ export default function Contact() {
                   <div className="contact-detail-icon">📍</div>
                   <div className="contact-detail-text" style={{ textAlign: 'left' }}>
                     <h4>Location</h4>
-                    <p>India — Ready to Relocate</p>
+                    <p>India</p>
                   </div>
                 </div>
 

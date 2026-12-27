@@ -21,7 +21,6 @@ export default function Home() {
           <h1>HARISH KUMAR</h1>
           <div className="hero-divider"></div>
           <p className="hero-subtitle">3D GAME ARTIST</p>
-          <p className="hero-subtitle" style={{ fontSize: '0.9rem', letterSpacing: '0.2em', opacity: 0.85 }}>READY TO RELOCATE</p>
 
           <div className="hero-tags">
             <span>CHARACTERS, PROPS &amp; ENVIRONMENTS</span>
@@ -45,9 +44,6 @@ export default function Home() {
             <Link to="/contact" className="hero-btn-secondary">
               Contact Me
             </Link>
-            <a href="https://linkedin.com/in/harish-18hk" target="_blank" rel="noreferrer" className="hero-btn-secondary">
-              LinkedIn
-            </a>
           </div>
         </div>
 
