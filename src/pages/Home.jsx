@@ -21,6 +21,7 @@ export default function Home() {
           <h1>HARISH KUMAR</h1>
           <div className="hero-divider"></div>
           <p className="hero-subtitle">3D GAME ARTIST</p>
+          <p className="hero-subtitle" style={{ fontSize: '0.9rem', letterSpacing: '0.2em', opacity: 0.85 }}>READY TO RELOCATE</p>
 
           <div className="hero-tags">
             <span>CHARACTERS, PROPS &amp; ENVIRONMENTS</span>
