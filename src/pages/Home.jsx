@@ -45,6 +45,9 @@ export default function Home() {
             <Link to="/contact" className="hero-btn-secondary">
               Contact Me
             </Link>
+            <a href="https://linkedin.com/in/harish-18hk" target="_blank" rel="noreferrer" className="hero-btn-secondary">
+              LinkedIn
+            </a>
           </div>
         </div>
 
@@ -60,8 +63,14 @@ export default function Home() {
           <RevealOnScroll>
             <h2>ABOUT&nbsp;ME</h2>
             <p className="about-text">
-              3D Game Artist with 4+ years of hands-on experience shipping game-ready characters, props, and real-time environments in Unity (URP/HDRP) and Unreal Engine 5. Expert in the complete game art pipeline — blockout to final in-engine implementation, PBR texturing, procedural materials, shader authoring, character integration, and cinematic sequencing — with a proven track record of optimizing for constrained mobile and standalone hardware.
+              3D Game Artist with 5 years of hands-on experience shipping game-ready characters, props, and real-time environments in Unity (URP/HDRP) and Unreal Engine 5. Expert in the complete game art pipeline — blockout to final in-engine implementation, PBR texturing, procedural materials, shader authoring, character integration, and cinematic sequencing — with a proven track record of optimizing for constrained mobile and standalone hardware.
             </p>
+            <div style={{ display: 'flex', gap: '24px', justifyContent: 'center', flexWrap: 'wrap', marginTop: '32px', textAlign: 'center' }}>
+              <div><strong style={{ fontSize: '1.6rem' }}>72+ FPS</strong><br />Standalone Quest 3</div>
+              <div><strong style={{ fontSize: '1.6rem' }}>60%</strong><br />Package size reduction</div>
+              <div><strong style={{ fontSize: '1.6rem' }}>5 km</strong><br />Real-time city simulation</div>
+              <div><strong style={{ fontSize: '1.6rem' }}>2×2 km</strong><br />UE5.6 historical world</div>
+            </div>
           </RevealOnScroll>
         </div>
       </section>
@@ -75,79 +84,6 @@ export default function Home() {
           </RevealOnScroll>
         </div>
       </section>
-
-      {/* ===== 1. MADURAI 1658 ===== */}
-      <ProjectSection
-        bgClass="section-alt"
-        title="MADURAI 1658 (UE5)"
-        subtitle="Game-Ready Environment &amp; Character Pipeline – Unreal Engine 5.6"
-        bullets={[
-          'Built the 17th-century Madurai Theppakulam in UE5.6 from blockout to final lighting using historical and on-site references.',
-          'Modeled modular temple assets in Blender with clean UVs, LODs, Substance Painter PBR materials, and custom foliage/water shaders.',
-          'Implemented Blueprints for procedural placement, vertex wind, and ambient fish AI while balancing draw calls and real-time framerates.',
-          'Created a game-ready Pandiyan warrior on MetaHuman with ZBrush-sculpted armor, Marvelous Designer clothing, Substance Painter PBR, and skin weighting.',
-        ]}
-        image={`${WEEBLY_BASE}/uploads/1/4/8/4/148408434/published/screenshot-2025-10-14-235714.png?1760555097`}
-        youtubeId="kIIVA94g4rM"
-        galleryImages={[
-          {
-            thumb: `${WEEBLY_BASE}/uploads/1/4/8/4/148408434/img-20251004-130205-881.png`,
-            full: `${WEEBLY_BASE}/uploads/1/4/8/4/148408434/img-20251004-130205-881_orig.png`,
-          },
-          {
-            thumb: `${WEEBLY_BASE}/uploads/1/4/8/4/148408434/photo-2025-10-16-01-02-37.jpg`,
-            full: `${WEEBLY_BASE}/uploads/1/4/8/4/148408434/photo-2025-10-16-01-02-37_orig.jpg`,
-          },
-          {
-            thumb: `${WEEBLY_BASE}/uploads/1/4/8/4/148408434/screenshot-2025-07-23-184017-2.png`,
-            full: `${WEEBLY_BASE}/uploads/1/4/8/4/148408434/screenshot-2025-07-23-184017-2_orig.png`,
-          },
-          {
-            thumb: `${WEEBLY_BASE}/uploads/1/4/8/4/148408434/screenshot-2025-07-23-184109-2.png`,
-            full: `${WEEBLY_BASE}/uploads/1/4/8/4/148408434/screenshot-2025-07-23-184109-2_orig.png`,
-          },
-          {
-            thumb: `${WEEBLY_BASE}/uploads/1/4/8/4/148408434/screenshot-2025-07-23-185009-2.png`,
-            full: `${WEEBLY_BASE}/uploads/1/4/8/4/148408434/screenshot-2025-07-23-185009-2_orig.png`,
-          },
-          {
-            thumb: `${WEEBLY_BASE}/uploads/1/4/8/4/148408434/inshot-20251016-011218842.jpg`,
-            full: `${WEEBLY_BASE}/uploads/1/4/8/4/148408434/inshot-20251016-011218842_orig.jpg`,
-          },
-          {
-            thumb: '/madurai_references.png',
-            full: '/madurai_references.png',
-          },
-        ]}
-      />
-
-      {/* ===== 2. UNITY SHADERS ===== */}
-      <ProjectSection
-        bgClass="section-dark"
-        title="UNITY SHADERS"
-        subtitle="Procedural vs Image Textures – Unity Visual Shader"
-        bullets={[
-          'Built two complete scenes in Unity: one using image textures and the other using a large procedural shader covering concrete, brick, stone, steel, rust, and dust overlays.',
-          'Compared visual fidelity while analyzing draw calls, material instancing, and performance suitability for real-time mobile and game targets.',
-          'Focused on package size, build size, GPU usage, and exposed shader parameters to achieve scalable visuals with stable runtime framerates.',
-          'Recorded package and build sizes: Procedural – 182 MB package | 386 MB build; Image Texture – 461 MB package | 386 MB build.',
-        ]}
-        image={`${WEEBLY_BASE}/uploads/1/4/8/4/148408434/screenshot-2025-06-07-163624-4_orig.png`}
-        galleryImages={[
-          {
-            thumb: `${WEEBLY_BASE}/uploads/1/4/8/4/148408434/photo-2025-10-17-01-48-37.jpg`,
-            full: `${WEEBLY_BASE}/uploads/1/4/8/4/148408434/photo-2025-10-17-01-48-37_orig.jpg`,
-          },
-          {
-            thumb: `${WEEBLY_BASE}/uploads/1/4/8/4/148408434/photo-2025-10-17-01-48-41.jpg`,
-            full: `${WEEBLY_BASE}/uploads/1/4/8/4/148408434/photo-2025-10-17-01-48-41_orig.jpg`,
-          },
-          {
-            thumb: `${WEEBLY_BASE}/uploads/1/4/8/4/148408434/photo-2025-10-17-01-48-23.jpg`,
-            full: `${WEEBLY_BASE}/uploads/1/4/8/4/148408434/photo-2025-10-17-01-48-23_orig.jpg`,
-          },
-        ]}
-      />
 
       {/* ===== 3. DENSO VEHICLE DRIVING ===== */}
       <ProjectSection
@@ -179,6 +115,73 @@ export default function Home() {
           {
             thumb: `${WEEBLY_BASE}/uploads/1/4/8/4/148408434/screenshot-2025-10-15-122053.png`,
             full: `${WEEBLY_BASE}/uploads/1/4/8/4/148408434/screenshot-2025-10-15-122053_orig.png`,
+          },
+        ]}
+      />
+
+      {/* ===== 7. APOLLO TYRES ===== */}
+      <ProjectSection
+        bgClass="section-darker"
+        title="APOLLO TYRES"
+        subtitle="Factory Digital Twin &amp; Real-Time Logistics – Apollo Tyres"
+        bullets={[
+          "Currently developing a real-time digital twin of Apollo's Chennai factory in Unity, showcasing live machine operations and logistics flow.",
+          'Conducted on-site visits to gather measurements and process data for accurate replication.',
+          'Focusing on asset optimization, baked lighting, and custom shaders to achieve realistic visuals with stable runtime performance.',
+        ]}
+        image={`${WEEBLY_BASE}/uploads/1/4/8/4/148408434/screenshot-2025-09-23-105610-2_orig.png`}
+        galleryImages={[
+          {
+            thumb: `${WEEBLY_BASE}/uploads/1/4/8/4/148408434/screenshot-2025-09-24-121118-2.png`,
+            full: `${WEEBLY_BASE}/uploads/1/4/8/4/148408434/screenshot-2025-09-24-121118-2_orig.png`,
+          },
+          {
+            thumb: `${WEEBLY_BASE}/uploads/1/4/8/4/148408434/screenshot-2025-09-24-121715-2.png`,
+            full: `${WEEBLY_BASE}/uploads/1/4/8/4/148408434/screenshot-2025-09-24-121715-2_orig.png`,
+          },
+          {
+            thumb: `${WEEBLY_BASE}/uploads/1/4/8/4/148408434/screenshot-2025-09-24-120729-2.png`,
+            full: `${WEEBLY_BASE}/uploads/1/4/8/4/148408434/screenshot-2025-09-24-120729-2_orig.png`,
+          },
+          {
+            thumb: `${WEEBLY_BASE}/uploads/1/4/8/4/148408434/screenshot-2025-09-23-105610-2.png`,
+            full: `${WEEBLY_BASE}/uploads/1/4/8/4/148408434/screenshot-2025-09-23-105610-2_orig.png`,
+          },
+          {
+            thumb: `${WEEBLY_BASE}/uploads/1/4/8/4/148408434/screenshot-2025-09-23-105703-2.png`,
+            full: `${WEEBLY_BASE}/uploads/1/4/8/4/148408434/screenshot-2025-09-23-105703-2_orig.png`,
+          },
+          {
+            thumb: `${WEEBLY_BASE}/uploads/1/4/8/4/148408434/screenshot-2025-09-23-105456-2.png`,
+            full: `${WEEBLY_BASE}/uploads/1/4/8/4/148408434/screenshot-2025-09-23-105456-2_orig.png`,
+          },
+        ]}
+      />
+
+      {/* ===== 2. UNITY SHADERS ===== */}
+      <ProjectSection
+        bgClass="section-dark"
+        title="UNITY SHADERS"
+        subtitle="Procedural vs Image Textures – Unity Visual Shader"
+        bullets={[
+          'Built two complete scenes in Unity: one using image textures and the other using a large procedural shader covering concrete, brick, stone, steel, rust, and dust overlays.',
+          'Compared visual fidelity while analyzing draw calls, material instancing, and performance suitability for real-time mobile and game targets.',
+          'Focused on package size, build size, GPU usage, and exposed shader parameters to achieve scalable visuals with stable runtime framerates.',
+          'Recorded package and build sizes: Procedural – 182 MB package | 386 MB build; Image Texture – 461 MB package | 386 MB build.',
+        ]}
+        image={`${WEEBLY_BASE}/uploads/1/4/8/4/148408434/screenshot-2025-06-07-163624-4_orig.png`}
+        galleryImages={[
+          {
+            thumb: `${WEEBLY_BASE}/uploads/1/4/8/4/148408434/photo-2025-10-17-01-48-37.jpg`,
+            full: `${WEEBLY_BASE}/uploads/1/4/8/4/148408434/photo-2025-10-17-01-48-37_orig.jpg`,
+          },
+          {
+            thumb: `${WEEBLY_BASE}/uploads/1/4/8/4/148408434/photo-2025-10-17-01-48-41.jpg`,
+            full: `${WEEBLY_BASE}/uploads/1/4/8/4/148408434/photo-2025-10-17-01-48-41_orig.jpg`,
+          },
+          {
+            thumb: `${WEEBLY_BASE}/uploads/1/4/8/4/148408434/photo-2025-10-17-01-48-23.jpg`,
+            full: `${WEEBLY_BASE}/uploads/1/4/8/4/148408434/photo-2025-10-17-01-48-23_orig.jpg`,
           },
         ]}
       />
@@ -273,6 +276,94 @@ export default function Home() {
         </div>
       </section>
 
+      {/* ===== 8. WEAPONS, HERO PROPS & UE5 CINEMATICS ===== */}
+      <ProjectSection
+        bgClass="section-alt"
+        title="WEAPONS, HERO PROPS &amp; UE5 CINEMATICS"
+        subtitle="Hard-Surface Props, PBR Texturing &amp; Real-Time Sequences"
+        bullets={[
+          '3D Weapon & Hero Prop Assets: Modeled futuristic weapons and hard-surface props in Blender with clean topology, UV packing, and realistic PBR materials in Substance Painter.',
+          'ISRO Launch Recreation (UE5): Built a real-time rocket launch sequence in Unreal Engine 5 with atmospheric sky lighting, VFX, and dynamic camera motion.',
+          'Woods – Mathikettan Solai (UE5): Crafted a real-time environment showcase featuring character animation, lighting, and immersive environmental storytelling.',
+        ]}
+        image={`${WEEBLY_BASE}/uploads/1/4/8/4/148408434/screenshot-2024-12-17-182911.png`}
+        youtubeId="jPNUL_kHXDM"
+        galleryCols={3}
+        galleryImages={[
+          {
+            thumb: `${WEEBLY_BASE}/uploads/1/4/8/4/148408434/3-4.jpg`,
+            full: `${WEEBLY_BASE}/uploads/1/4/8/4/148408434/3-4_orig.jpg`,
+          },
+          {
+            thumb: `${WEEBLY_BASE}/uploads/1/4/8/4/148408434/1-6.jpg`,
+            full: `${WEEBLY_BASE}/uploads/1/4/8/4/148408434/1-6_orig.jpg`,
+          },
+          {
+            thumb: `${WEEBLY_BASE}/uploads/1/4/8/4/148408434/5.jpg`,
+            full: `${WEEBLY_BASE}/uploads/1/4/8/4/148408434/5_orig.jpg`,
+          },
+        ]}
+      />
+
+      {/* ===== WEAPONS & CINEMATICS extra video row ===== */}
+      <section className="section section-alt" style={{ paddingTop: 0 }}>
+        <div className="container">
+          <RevealOnScroll>
+            <div className="media-row">
+              <div>
+                <YouTubeEmbed videoId="qtHk8_H44FA" />
+              </div>
+              <div></div>
+            </div>
+          </RevealOnScroll>
+        </div>
+      </section>
+
+      {/* ===== 1. MADURAI 1658 ===== */}
+      <ProjectSection
+        bgClass="section-alt"
+        title="MADURAI 1658 (UE5)"
+        subtitle="Game-Ready Environment &amp; Character Pipeline – Unreal Engine 5.6"
+        bullets={[
+          'Built the 17th-century Madurai Theppakulam in UE5.6 from blockout to final lighting using historical and on-site references.',
+          'Modeled modular temple assets in Blender with clean UVs, LODs, Substance Painter PBR materials, and custom foliage/water shaders.',
+          'Implemented Blueprints for procedural placement, vertex wind, and ambient fish AI while balancing draw calls and real-time framerates.',
+          'Created a game-ready Pandiyan warrior on MetaHuman with armor with ZBrush (working knowledge) support, Marvelous Designer clothing, Substance Painter PBR, and skin weighting.',
+        ]}
+        image={`${WEEBLY_BASE}/uploads/1/4/8/4/148408434/published/screenshot-2025-10-14-235714.png?1760555097`}
+        youtubeId="kIIVA94g4rM"
+        galleryImages={[
+          {
+            thumb: `${WEEBLY_BASE}/uploads/1/4/8/4/148408434/img-20251004-130205-881.png`,
+            full: `${WEEBLY_BASE}/uploads/1/4/8/4/148408434/img-20251004-130205-881_orig.png`,
+          },
+          {
+            thumb: `${WEEBLY_BASE}/uploads/1/4/8/4/148408434/photo-2025-10-16-01-02-37.jpg`,
+            full: `${WEEBLY_BASE}/uploads/1/4/8/4/148408434/photo-2025-10-16-01-02-37_orig.jpg`,
+          },
+          {
+            thumb: `${WEEBLY_BASE}/uploads/1/4/8/4/148408434/screenshot-2025-07-23-184017-2.png`,
+            full: `${WEEBLY_BASE}/uploads/1/4/8/4/148408434/screenshot-2025-07-23-184017-2_orig.png`,
+          },
+          {
+            thumb: `${WEEBLY_BASE}/uploads/1/4/8/4/148408434/screenshot-2025-07-23-184109-2.png`,
+            full: `${WEEBLY_BASE}/uploads/1/4/8/4/148408434/screenshot-2025-07-23-184109-2_orig.png`,
+          },
+          {
+            thumb: `${WEEBLY_BASE}/uploads/1/4/8/4/148408434/screenshot-2025-07-23-185009-2.png`,
+            full: `${WEEBLY_BASE}/uploads/1/4/8/4/148408434/screenshot-2025-07-23-185009-2_orig.png`,
+          },
+          {
+            thumb: `${WEEBLY_BASE}/uploads/1/4/8/4/148408434/inshot-20251016-011218842.jpg`,
+            full: `${WEEBLY_BASE}/uploads/1/4/8/4/148408434/inshot-20251016-011218842_orig.jpg`,
+          },
+          {
+            thumb: '/madurai_references.png',
+            full: '/madurai_references.png',
+          },
+        ]}
+      />
+
       {/* ===== 5. DENSO PEDESTRIAN ===== */}
       <ProjectSection
         bgClass="section-alt2"
@@ -339,88 +430,6 @@ export default function Home() {
           },
         ]}
       />
-
-      {/* ===== 7. APOLLO TYRES ===== */}
-      <ProjectSection
-        bgClass="section-darker"
-        title="APOLLO TYRES"
-        subtitle="Factory Digital Twin &amp; Real-Time Logistics – Apollo Tyres"
-        bullets={[
-          "Currently developing a real-time digital twin of Apollo's Chennai factory in Unity, showcasing live machine operations and logistics flow.",
-          'Conducted on-site visits to gather measurements and process data for accurate replication.',
-          'Focusing on asset optimization, baked lighting, and custom shaders to achieve realistic visuals with stable runtime performance.',
-        ]}
-        image={`${WEEBLY_BASE}/uploads/1/4/8/4/148408434/screenshot-2025-09-23-105610-2_orig.png`}
-        galleryImages={[
-          {
-            thumb: `${WEEBLY_BASE}/uploads/1/4/8/4/148408434/screenshot-2025-09-24-121118-2.png`,
-            full: `${WEEBLY_BASE}/uploads/1/4/8/4/148408434/screenshot-2025-09-24-121118-2_orig.png`,
-          },
-          {
-            thumb: `${WEEBLY_BASE}/uploads/1/4/8/4/148408434/screenshot-2025-09-24-121715-2.png`,
-            full: `${WEEBLY_BASE}/uploads/1/4/8/4/148408434/screenshot-2025-09-24-121715-2_orig.png`,
-          },
-          {
-            thumb: `${WEEBLY_BASE}/uploads/1/4/8/4/148408434/screenshot-2025-09-24-120729-2.png`,
-            full: `${WEEBLY_BASE}/uploads/1/4/8/4/148408434/screenshot-2025-09-24-120729-2_orig.png`,
-          },
-          {
-            thumb: `${WEEBLY_BASE}/uploads/1/4/8/4/148408434/screenshot-2025-09-23-105610-2.png`,
-            full: `${WEEBLY_BASE}/uploads/1/4/8/4/148408434/screenshot-2025-09-23-105610-2_orig.png`,
-          },
-          {
-            thumb: `${WEEBLY_BASE}/uploads/1/4/8/4/148408434/screenshot-2025-09-23-105703-2.png`,
-            full: `${WEEBLY_BASE}/uploads/1/4/8/4/148408434/screenshot-2025-09-23-105703-2_orig.png`,
-          },
-          {
-            thumb: `${WEEBLY_BASE}/uploads/1/4/8/4/148408434/screenshot-2025-09-23-105456-2.png`,
-            full: `${WEEBLY_BASE}/uploads/1/4/8/4/148408434/screenshot-2025-09-23-105456-2_orig.png`,
-          },
-        ]}
-      />
-
-      {/* ===== 8. WEAPONS, HERO PROPS & UE5 CINEMATICS ===== */}
-      <ProjectSection
-        bgClass="section-alt"
-        title="WEAPONS, HERO PROPS &amp; UE5 CINEMATICS"
-        subtitle="Hard-Surface Props, PBR Texturing &amp; Real-Time Sequences"
-        bullets={[
-          '3D Weapon & Hero Prop Assets: Modeled futuristic weapons and hard-surface props in Blender with clean topology, UV packing, and realistic PBR materials in Substance Painter.',
-          'ISRO Launch Recreation (UE5): Built a real-time rocket launch sequence in Unreal Engine 5 with atmospheric sky lighting, VFX, and dynamic camera motion.',
-          'Woods – Mathikettan Solai (UE5): Crafted a real-time environment showcase featuring character animation, lighting, and immersive environmental storytelling.',
-        ]}
-        image={`${WEEBLY_BASE}/uploads/1/4/8/4/148408434/screenshot-2024-12-17-182911.png`}
-        youtubeId="jPNUL_kHXDM"
-        galleryCols={3}
-        galleryImages={[
-          {
-            thumb: `${WEEBLY_BASE}/uploads/1/4/8/4/148408434/3-4.jpg`,
-            full: `${WEEBLY_BASE}/uploads/1/4/8/4/148408434/3-4_orig.jpg`,
-          },
-          {
-            thumb: `${WEEBLY_BASE}/uploads/1/4/8/4/148408434/1-6.jpg`,
-            full: `${WEEBLY_BASE}/uploads/1/4/8/4/148408434/1-6_orig.jpg`,
-          },
-          {
-            thumb: `${WEEBLY_BASE}/uploads/1/4/8/4/148408434/5.jpg`,
-            full: `${WEEBLY_BASE}/uploads/1/4/8/4/148408434/5_orig.jpg`,
-          },
-        ]}
-      />
-
-      {/* ===== WEAPONS & CINEMATICS extra video row ===== */}
-      <section className="section section-alt" style={{ paddingTop: 0 }}>
-        <div className="container">
-          <RevealOnScroll>
-            <div className="media-row">
-              <div>
-                <YouTubeEmbed videoId="qtHk8_H44FA" />
-              </div>
-              <div></div>
-            </div>
-          </RevealOnScroll>
-        </div>
-      </section>
 
       {/* ===== 9. KARTHICK COTTAGE (hidden) =====
       <ProjectSection
@@ -498,14 +507,14 @@ export default function Home() {
               <span className="highlight">UNREAL ENGINE</span> |{' '}
               <span className="highlight">UNITY</span> |{' '}
               <span className="highlight">BLENDER</span> |{' '}
-              <span className="highlight">MAYA</span> |{' '}
-              <span className="highlight">ZBRUSH</span> |{' '}
+              
               <span className="highlight">SUBSTANCE PAINTER</span> |{' '}
               <span className="highlight">PHOTOSHOP</span> |{' '}
               <span className="highlight">COMFYUI</span> |{' '}
               <span className="highlight">MCP (UNITY · UE5 · BLENDER)</span>
               <br />
-              SUBSTANCE DESIGNER | 3DS MAX | MESHY | CHARACTER CREATOR 5 | ICLONE 8
+              SUBSTANCE DESIGNER | HLSL | AMPLIFY SHADER EDITOR | 3DS MAX | MESHY | CHARACTER CREATOR 5 | ICLONE 8<br />
+              Working knowledge: MAYA | ZBRUSH
             </p>
           </RevealOnScroll>
         </div>

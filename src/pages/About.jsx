@@ -10,11 +10,11 @@ export default function About() {
     },
     {
       title: '3D Art Pipeline',
-      description: 'Blender, 3ds Max, Maya, ZBrush, Substance Painter, Photoshop, Retopology, Modular Environments, PBR Workflows',
+      description: 'Blender, 3ds Max, Substance Painter, Substance Designer, Photoshop, Maya (working knowledge), ZBrush (working knowledge), Retopology, Modular Environments, PBR Workflows',
     },
     {
       title: 'Shaders & Materials',
-      description: 'Shader Graph (Unity), Material Editor (UE5), Substance Designer, Procedural Materials, Texture Atlasing, UV Packing, Texture Baking',
+      description: 'Shader Graph (Unity), HLSL, Amplify Shader Editor, Material Editor (UE5), Substance Designer, Procedural Materials, Texture Atlasing, UV Packing, Texture Baking',
     },
     {
       title: 'Character & Animation',
@@ -55,7 +55,7 @@ export default function About() {
               <h2>Harish Kumar</h2>
               <p className="role">3D Game Artist</p>
               <p>
-                3D Game Artist with 4+ years of hands-on experience shipping game-ready characters, props, and interactive real-time environments in Unity (URP/HDRP) and Unreal Engine 5.
+                3D Game Artist with 5 years of hands-on experience shipping game-ready characters, props, and interactive real-time environments in Unity (URP/HDRP) and Unreal Engine 5.
               </p>
               <p>
                 Expert in the complete game art pipeline — environment modeling, procedural materials, shader authoring, particle effects, character integration, and cinematic sequencing.
