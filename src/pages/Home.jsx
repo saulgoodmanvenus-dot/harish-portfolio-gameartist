@@ -72,6 +72,7 @@ export default function Home() {
           </RevealOnScroll>
         </div>
       </section>
+
       {/* ===== PROJECTS HEADER ===== */}
       <section className="section section-dark" id="featured-projects" style={{ paddingBottom: 0 }}>
         <div className="container">
@@ -83,30 +84,54 @@ export default function Home() {
         </div>
       </section>
 
-      {/* ===== AI-TO-3D PRODUCTION PIPELINE (COMFYUI) ===== */}
+      {/* ===== 1. MADURAI 1658 ===== */}
       <ProjectSection
         bgClass="section-alt"
-        title="AI-TO-3D PRODUCTION PIPELINE (COMFYUI)"
-        subtitle="Reusable Local Workflow: Single Concept → Game-Ready PBR Assets (Hunyuan3D + Custom Python Nodes)"
+        title="MADURAI 1658 (UE5)"
+        subtitle="Game-Ready Environment &amp; Character Pipeline – Unreal Engine 5.6"
         bullets={[
-          'Built a 100% offline, reusable 65-node ComfyUI workflow (11 groups, 84 links) replacing cloud tools like Meshy AI and Tripo for NDA-safe, zero-credit studio asset generation on an 8 GB RTX 4060 GPU.',
-          'Validated realistic and stylized game targets from clean studio references (Octree 320, 30 paint steps, 1024² normal bake): Bronze Warrior Bust (520K → 35,000 tris, 93.3% cut) and Stylized Treasure Chest (821K → 12,000 tris, 98.5% cut), both watertight and single-component.',
-          'Authored custom node packs (Clean3D_Resilient, Clean3D_Template, Clean3D_AssetZip) for raw high-poly archival, linear .cube 3D LUT material presets, and packed glTF metallic-roughness exports.',
-          'Benchmarked unmodified AI output transparently alongside an early flash-photo baseline — flagging unstructured decimation triangles, xatlas UVs, and final Blender / Substance Painter / Unity URP polish steps (re-UV, hinged lid pivot, LOD0–LOD2).',
+          'Built the 17th-century Madurai Theppakulam in UE5.6 from blockout to final lighting using historical and on-site references.',
+          'Modeled modular temple assets in Blender with clean UVs, LODs, Substance Painter PBR materials, and custom foliage/water shaders.',
+          'Implemented Blueprints for procedural placement, vertex wind, and ambient fish AI while balancing draw calls and real-time framerates.',
+          'Created a game-ready Pandiyan warrior on MetaHuman with armor with ZBrush (working knowledge) support, Marvelous Designer clothing, Substance Painter PBR, and skin weighting.',
         ]}
-        image="/ai_3d_pipeline/master_showcase.webp"
-        galleryCols={2}
+        image={`${WEEBLY_BASE}/uploads/1/4/8/4/148408434/published/screenshot-2025-10-14-235714.png?1760555097`}
+        youtubeId="kIIVA94g4rM"
         galleryImages={[
-          { thumb: '/ai_3d_pipeline/bust_complete_thumb.webp', full: '/ai_3d_pipeline/bust_complete.webp' },
-          { thumb: '/ai_3d_pipeline/chest_complete_thumb.webp', full: '/ai_3d_pipeline/chest_complete.webp' },
-          { thumb: '/ai_3d_pipeline/workflow_graph_clean_thumb.webp', full: '/ai_3d_pipeline/workflow_graph_clean.webp' },
-          { thumb: '/ai_3d_pipeline/comfyui_shape_cleanup_thumb.webp', full: '/ai_3d_pipeline/comfyui_shape_cleanup.webp' },
+          {
+            thumb: `${WEEBLY_BASE}/uploads/1/4/8/4/148408434/img-20251004-130205-881.png`,
+            full: `${WEEBLY_BASE}/uploads/1/4/8/4/148408434/img-20251004-130205-881_orig.png`,
+          },
+          {
+            thumb: `${WEEBLY_BASE}/uploads/1/4/8/4/148408434/photo-2025-10-16-01-02-37.jpg`,
+            full: `${WEEBLY_BASE}/uploads/1/4/8/4/148408434/photo-2025-10-16-01-02-37_orig.jpg`,
+          },
+          {
+            thumb: `${WEEBLY_BASE}/uploads/1/4/8/4/148408434/screenshot-2025-07-23-184017-2.png`,
+            full: `${WEEBLY_BASE}/uploads/1/4/8/4/148408434/screenshot-2025-07-23-184017-2_orig.png`,
+          },
+          {
+            thumb: `${WEEBLY_BASE}/uploads/1/4/8/4/148408434/screenshot-2025-07-23-184109-2.png`,
+            full: `${WEEBLY_BASE}/uploads/1/4/8/4/148408434/screenshot-2025-07-23-184109-2_orig.png`,
+          },
+          {
+            thumb: `${WEEBLY_BASE}/uploads/1/4/8/4/148408434/screenshot-2025-07-23-185009-2.png`,
+            full: `${WEEBLY_BASE}/uploads/1/4/8/4/148408434/screenshot-2025-07-23-185009-2_orig.png`,
+          },
+          {
+            thumb: `${WEEBLY_BASE}/uploads/1/4/8/4/148408434/inshot-20251016-011218842.jpg`,
+            full: `${WEEBLY_BASE}/uploads/1/4/8/4/148408434/inshot-20251016-011218842_orig.jpg`,
+          },
+          {
+            thumb: '/madurai_references.png',
+            full: '/madurai_references.png',
+          },
         ]}
       />
 
-      {/* ===== 3. DENSO VEHICLE DRIVING ===== */}
+      {/* ===== 2. DENSO VEHICLE DRIVING ===== */}
       <ProjectSection
-        bgClass="section-darker"
+        bgClass="section-dark"
         title="DENSO: VEHICLE DRIVING (5KM OPEN WORLD)"
         subtitle="5 km Open-World Car &amp; Bike Driving — PCVR &amp; Desktop"
         bullets={[
@@ -138,48 +163,30 @@ export default function Home() {
         ]}
       />
 
-      {/* ===== 7. APOLLO TYRES ===== */}
+      {/* ===== 3. AI-TO-3D PRODUCTION PIPELINE (COMFYUI) ===== */}
       <ProjectSection
-        bgClass="section-darker"
-        title="APOLLO TYRES"
-        subtitle="Factory Digital Twin &amp; Real-Time Logistics – Apollo Tyres"
+        bgClass="section-alt"
+        title="AI-TO-3D PRODUCTION PIPELINE (COMFYUI)"
+        subtitle="Reusable Local Workflow: Single Concept → Game-Ready PBR Assets (Hunyuan3D + Custom Python Nodes)"
         bullets={[
-          "Currently developing a real-time digital twin of Apollo's Chennai factory in Unity, showcasing live machine operations and logistics flow.",
-          'Conducted on-site visits to gather measurements and process data for accurate replication.',
-          'Focusing on asset optimization, baked lighting, and custom shaders to achieve realistic visuals with stable runtime performance.',
+          'Built a 100% offline, reusable 65-node ComfyUI workflow (11 groups, 84 links) replacing cloud tools like Meshy AI and Tripo for NDA-safe, zero-credit studio asset generation on an 8 GB RTX 4060 GPU.',
+          'Validated realistic and stylized game targets from clean studio references (Octree 320, 30 paint steps, 1024² normal bake): Bronze Warrior Bust (520K → 35,000 tris, 93.3% cut) and Stylized Treasure Chest (821K → 12,000 tris, 98.5% cut), both watertight and single-component.',
+          'Authored custom node packs (Clean3D_Resilient, Clean3D_Template, Clean3D_AssetZip) for raw high-poly archival, linear .cube 3D LUT material presets, and packed glTF metallic-roughness exports.',
+          'Benchmarked unmodified AI output transparently alongside an early flash-photo baseline — flagging unstructured decimation triangles, xatlas UVs, and final Blender / Substance Painter / Unity URP polish steps (re-UV, hinged lid pivot, LOD0–LOD2).',
         ]}
-        image={`${WEEBLY_BASE}/uploads/1/4/8/4/148408434/screenshot-2025-09-23-105610-2_orig.png`}
+        image="/ai_3d_pipeline/master_showcase.webp"
+        galleryCols={2}
         galleryImages={[
-          {
-            thumb: `${WEEBLY_BASE}/uploads/1/4/8/4/148408434/screenshot-2025-09-24-121118-2.png`,
-            full: `${WEEBLY_BASE}/uploads/1/4/8/4/148408434/screenshot-2025-09-24-121118-2_orig.png`,
-          },
-          {
-            thumb: `${WEEBLY_BASE}/uploads/1/4/8/4/148408434/screenshot-2025-09-24-121715-2.png`,
-            full: `${WEEBLY_BASE}/uploads/1/4/8/4/148408434/screenshot-2025-09-24-121715-2_orig.png`,
-          },
-          {
-            thumb: `${WEEBLY_BASE}/uploads/1/4/8/4/148408434/screenshot-2025-09-24-120729-2.png`,
-            full: `${WEEBLY_BASE}/uploads/1/4/8/4/148408434/screenshot-2025-09-24-120729-2_orig.png`,
-          },
-          {
-            thumb: `${WEEBLY_BASE}/uploads/1/4/8/4/148408434/screenshot-2025-09-23-105610-2.png`,
-            full: `${WEEBLY_BASE}/uploads/1/4/8/4/148408434/screenshot-2025-09-23-105610-2_orig.png`,
-          },
-          {
-            thumb: `${WEEBLY_BASE}/uploads/1/4/8/4/148408434/screenshot-2025-09-23-105703-2.png`,
-            full: `${WEEBLY_BASE}/uploads/1/4/8/4/148408434/screenshot-2025-09-23-105703-2_orig.png`,
-          },
-          {
-            thumb: `${WEEBLY_BASE}/uploads/1/4/8/4/148408434/screenshot-2025-09-23-105456-2.png`,
-            full: `${WEEBLY_BASE}/uploads/1/4/8/4/148408434/screenshot-2025-09-23-105456-2_orig.png`,
-          },
+          { thumb: '/ai_3d_pipeline/bust_complete_thumb.webp', full: '/ai_3d_pipeline/bust_complete.webp' },
+          { thumb: '/ai_3d_pipeline/chest_complete_thumb.webp', full: '/ai_3d_pipeline/chest_complete.webp' },
+          { thumb: '/ai_3d_pipeline/workflow_graph_clean_thumb.webp', full: '/ai_3d_pipeline/workflow_graph_clean.webp' },
+          { thumb: '/ai_3d_pipeline/comfyui_shape_cleanup_thumb.webp', full: '/ai_3d_pipeline/comfyui_shape_cleanup.webp' },
         ]}
       />
 
-      {/* ===== 2. UNITY SHADERS ===== */}
+      {/* ===== 4. UNITY SHADERS ===== */}
       <ProjectSection
-        bgClass="section-dark"
+        bgClass="section-darker"
         title="UNITY SHADERS"
         subtitle="Procedural vs Image Textures – Unity Visual Shader"
         bullets={[
@@ -205,7 +212,7 @@ export default function Home() {
         ]}
       />
 
-      {/* ===== 4. AUTISM VR + RESEARCH ===== */}
+      {/* ===== 5. AUTISM VR + RESEARCH ===== */}
       <section className="section section-dark project-section">
         <div className="container">
           <RevealOnScroll>
@@ -295,7 +302,41 @@ export default function Home() {
         </div>
       </section>
 
-      {/* ===== 8. WEAPONS, HERO PROPS & UE5 CINEMATICS ===== */}
+      {/* ===== 6. DENSO PEDESTRIAN ===== */}
+      <ProjectSection
+        bgClass="section-alt2"
+        title="DENSO: PEDESTRIAN"
+        subtitle="Room-Scale VR Street Crossing (8 Scenes) – Denso"
+        bullets={[
+          'Sole artist and developer — built 8 real-time street scenes from blockout through final lighting, asset optimization, and standalone Meta Quest deployment.',
+          'Modeled and textured modular urban props, road crossings, and environmental assets tuned for strict standalone mobile/Quest frame budgets.',
+          'Engineered a true 40-foot room-scale traversal space where players physically walk to cross streets and navigate real-time traffic.',
+          'Handled end-to-end C# gameplay scripting and session analytics integration alongside complete 3D production.',
+        ]}
+        image={`${WEEBLY_BASE}/uploads/1/4/8/4/148408434/screenshot-2025-10-15-191652_orig.png`}
+        youtubeId="Qs8EYUKYsRM"
+        galleryCols={2}
+        galleryImages={[
+          {
+            thumb: '/ped_vr/ped_vr_5.png',
+            full: '/ped_vr/ped_vr_5.png',
+          },
+          {
+            thumb: '/ped_vr/ped_vr_6.png',
+            full: '/ped_vr/ped_vr_6.png',
+          },
+          {
+            thumb: '/ped_vr/ped_vr_3.jpg',
+            full: '/ped_vr/ped_vr_3.jpg',
+          },
+          {
+            thumb: '/ped_vr/ped_vr_4.jpg',
+            full: '/ped_vr/ped_vr_4.jpg',
+          },
+        ]}
+      />
+
+      {/* ===== 7. WEAPONS, HERO PROPS & UE5 CINEMATICS ===== */}
       <section className="section section-alt project-section">
         <div className="container">
           <RevealOnScroll>
@@ -353,86 +394,7 @@ export default function Home() {
         </div>
       </section>
 
-      {/* ===== 1. MADURAI 1658 ===== */}
-      <ProjectSection
-        bgClass="section-alt"
-        title="MADURAI 1658 (UE5)"
-        subtitle="Game-Ready Environment &amp; Character Pipeline – Unreal Engine 5.6"
-        bullets={[
-          'Built the 17th-century Madurai Theppakulam in UE5.6 from blockout to final lighting using historical and on-site references.',
-          'Modeled modular temple assets in Blender with clean UVs, LODs, Substance Painter PBR materials, and custom foliage/water shaders.',
-          'Implemented Blueprints for procedural placement, vertex wind, and ambient fish AI while balancing draw calls and real-time framerates.',
-          'Created a game-ready Pandiyan warrior on MetaHuman with armor with ZBrush (working knowledge) support, Marvelous Designer clothing, Substance Painter PBR, and skin weighting.',
-        ]}
-        image={`${WEEBLY_BASE}/uploads/1/4/8/4/148408434/published/screenshot-2025-10-14-235714.png?1760555097`}
-        youtubeId="kIIVA94g4rM"
-        galleryImages={[
-          {
-            thumb: `${WEEBLY_BASE}/uploads/1/4/8/4/148408434/img-20251004-130205-881.png`,
-            full: `${WEEBLY_BASE}/uploads/1/4/8/4/148408434/img-20251004-130205-881_orig.png`,
-          },
-          {
-            thumb: `${WEEBLY_BASE}/uploads/1/4/8/4/148408434/photo-2025-10-16-01-02-37.jpg`,
-            full: `${WEEBLY_BASE}/uploads/1/4/8/4/148408434/photo-2025-10-16-01-02-37_orig.jpg`,
-          },
-          {
-            thumb: `${WEEBLY_BASE}/uploads/1/4/8/4/148408434/screenshot-2025-07-23-184017-2.png`,
-            full: `${WEEBLY_BASE}/uploads/1/4/8/4/148408434/screenshot-2025-07-23-184017-2_orig.png`,
-          },
-          {
-            thumb: `${WEEBLY_BASE}/uploads/1/4/8/4/148408434/screenshot-2025-07-23-184109-2.png`,
-            full: `${WEEBLY_BASE}/uploads/1/4/8/4/148408434/screenshot-2025-07-23-184109-2_orig.png`,
-          },
-          {
-            thumb: `${WEEBLY_BASE}/uploads/1/4/8/4/148408434/screenshot-2025-07-23-185009-2.png`,
-            full: `${WEEBLY_BASE}/uploads/1/4/8/4/148408434/screenshot-2025-07-23-185009-2_orig.png`,
-          },
-          {
-            thumb: `${WEEBLY_BASE}/uploads/1/4/8/4/148408434/inshot-20251016-011218842.jpg`,
-            full: `${WEEBLY_BASE}/uploads/1/4/8/4/148408434/inshot-20251016-011218842_orig.jpg`,
-          },
-          {
-            thumb: '/madurai_references.png',
-            full: '/madurai_references.png',
-          },
-        ]}
-      />
-
-      {/* ===== 5. DENSO PEDESTRIAN ===== */}
-      <ProjectSection
-        bgClass="section-alt2"
-        title="DENSO: PEDESTRIAN"
-        subtitle="Room-Scale VR Street Crossing (8 Scenes) – Denso"
-        bullets={[
-          'Sole artist and developer — built 8 real-time street scenes from blockout through final lighting, asset optimization, and standalone Meta Quest deployment.',
-          'Modeled and textured modular urban props, road crossings, and environmental assets tuned for strict standalone mobile/Quest frame budgets.',
-          'Engineered a true 40-foot room-scale traversal space where players physically walk to cross streets and navigate real-time traffic.',
-          'Handled end-to-end C# gameplay scripting and session analytics integration alongside complete 3D production.',
-        ]}
-        image={`${WEEBLY_BASE}/uploads/1/4/8/4/148408434/screenshot-2025-10-15-191652_orig.png`}
-        youtubeId="Qs8EYUKYsRM"
-        galleryCols={2}
-        galleryImages={[
-          {
-            thumb: '/ped_vr/ped_vr_5.png',
-            full: '/ped_vr/ped_vr_5.png',
-          },
-          {
-            thumb: '/ped_vr/ped_vr_6.png',
-            full: '/ped_vr/ped_vr_6.png',
-          },
-          {
-            thumb: '/ped_vr/ped_vr_3.jpg',
-            full: '/ped_vr/ped_vr_3.jpg',
-          },
-          {
-            thumb: '/ped_vr/ped_vr_4.jpg',
-            full: '/ped_vr/ped_vr_4.jpg',
-          },
-        ]}
-      />
-
-      {/* ===== 6. AK RACING ===== */}
+      {/* ===== 8. AK RACING ===== */}
       <ProjectSection
         bgClass="section-dark"
         title="AK RACING"
@@ -465,7 +427,46 @@ export default function Home() {
         ]}
       />
 
-      {/* ===== 9. KARTHICK COTTAGE (hidden) =====
+      {/* ===== 9. APOLLO TYRES ===== */}
+      <ProjectSection
+        bgClass="section-darker"
+        title="APOLLO TYRES"
+        subtitle="Factory Digital Twin &amp; Real-Time Logistics – Apollo Tyres"
+        bullets={[
+          "Currently developing a real-time digital twin of Apollo's Chennai factory in Unity, showcasing live machine operations and logistics flow.",
+          'Conducted on-site visits to gather measurements and process data for accurate replication.',
+          'Focusing on asset optimization, baked lighting, and custom shaders to achieve realistic visuals with stable runtime performance.',
+        ]}
+        image={`${WEEBLY_BASE}/uploads/1/4/8/4/148408434/screenshot-2025-09-23-105610-2_orig.png`}
+        galleryImages={[
+          {
+            thumb: `${WEEBLY_BASE}/uploads/1/4/8/4/148408434/screenshot-2025-09-24-121118-2.png`,
+            full: `${WEEBLY_BASE}/uploads/1/4/8/4/148408434/screenshot-2025-09-24-121118-2_orig.png`,
+          },
+          {
+            thumb: `${WEEBLY_BASE}/uploads/1/4/8/4/148408434/screenshot-2025-09-24-121715-2.png`,
+            full: `${WEEBLY_BASE}/uploads/1/4/8/4/148408434/screenshot-2025-09-24-121715-2_orig.png`,
+          },
+          {
+            thumb: `${WEEBLY_BASE}/uploads/1/4/8/4/148408434/screenshot-2025-09-24-120729-2.png`,
+            full: `${WEEBLY_BASE}/uploads/1/4/8/4/148408434/screenshot-2025-09-24-120729-2_orig.png`,
+          },
+          {
+            thumb: `${WEEBLY_BASE}/uploads/1/4/8/4/148408434/screenshot-2025-09-23-105610-2.png`,
+            full: `${WEEBLY_BASE}/uploads/1/4/8/4/148408434/screenshot-2025-09-23-105610-2_orig.png`,
+          },
+          {
+            thumb: `${WEEBLY_BASE}/uploads/1/4/8/4/148408434/screenshot-2025-09-23-105703-2.png`,
+            full: `${WEEBLY_BASE}/uploads/1/4/8/4/148408434/screenshot-2025-09-23-105703-2_orig.png`,
+          },
+          {
+            thumb: `${WEEBLY_BASE}/uploads/1/4/8/4/148408434/screenshot-2025-09-23-105456-2.png`,
+            full: `${WEEBLY_BASE}/uploads/1/4/8/4/148408434/screenshot-2025-09-23-105456-2_orig.png`,
+          },
+        ]}
+      />
+
+      {/* ===== 10. KARTHICK COTTAGE (hidden) =====
       <ProjectSection
         bgClass="section-alt"
         title="KARTHICK COTTAGE"
@@ -541,7 +542,6 @@ export default function Home() {
               <span className="highlight">UNREAL ENGINE</span> |{' '}
               <span className="highlight">UNITY</span> |{' '}
               <span className="highlight">BLENDER</span> |{' '}
-              
               <span className="highlight">SUBSTANCE PAINTER</span> |{' '}
               <span className="highlight">PHOTOSHOP</span> |{' '}
               <span className="highlight">COMFYUI</span> |{' '}
