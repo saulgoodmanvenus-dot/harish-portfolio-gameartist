@@ -1203,14 +1203,19 @@ h6 {
   display: flex;
   align-items: center;
   justify-content: center;
+  padding: 24px;
   cursor: zoom-out;
-  animation: fadeIn 0.3s ease;
+  touch-action: manipulation;
+  animation: fadeIn 0.18s ease;
 }
 
 .lightbox-overlay img {
   max-width: 90vw;
   max-height: 90vh;
+  width: auto;
+  height: auto;
   object-fit: contain;
+  cursor: default;
   border-radius: 8px;
   box-shadow: 0 20px 60px rgba(0, 0, 0, 0.5);
 }

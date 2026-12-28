@@ -32,6 +32,8 @@ export default function Home() {
             <span>SUBSTANCE PAINTER</span>
             <span>•</span>
             <span>SHADER GRAPH</span>
+            <span>•</span>
+            <span>COMFYUI</span>
           </div>
 
           <div className="hero-actions">
@@ -80,6 +82,27 @@ export default function Home() {
           </RevealOnScroll>
         </div>
       </section>
+
+      {/* ===== AI-TO-3D PRODUCTION PIPELINE (COMFYUI) ===== */}
+      <ProjectSection
+        bgClass="section-alt"
+        title="AI-TO-3D PRODUCTION PIPELINE (COMFYUI)"
+        subtitle="Reusable Local Workflow: Single Concept → Game-Ready PBR Assets (Hunyuan3D + Custom Python Nodes)"
+        bullets={[
+          'Built a 100% offline, reusable 65-node ComfyUI workflow (11 groups, 84 links) replacing cloud tools like Meshy AI and Tripo for NDA-safe, zero-credit studio asset generation on an 8 GB RTX 4060 GPU.',
+          'Validated realistic and stylized game targets from clean studio references (Octree 320, 30 paint steps, 1024² normal bake): Bronze Warrior Bust (520K → 35,000 tris, 93.3% cut) and Stylized Treasure Chest (821K → 12,000 tris, 98.5% cut), both watertight and single-component.',
+          'Authored custom node packs (Clean3D_Resilient, Clean3D_Template, Clean3D_AssetZip) for raw high-poly archival, linear .cube 3D LUT material presets, and packed glTF metallic-roughness exports.',
+          'Benchmarked unmodified AI output transparently alongside an early flash-photo baseline — flagging unstructured decimation triangles, xatlas UVs, and final Blender / Substance Painter / Unity URP polish steps (re-UV, hinged lid pivot, LOD0–LOD2).',
+        ]}
+        image="/ai_3d_pipeline/master_showcase.webp"
+        galleryCols={2}
+        galleryImages={[
+          { thumb: '/ai_3d_pipeline/bust_complete_thumb.webp', full: '/ai_3d_pipeline/bust_complete.webp' },
+          { thumb: '/ai_3d_pipeline/chest_complete_thumb.webp', full: '/ai_3d_pipeline/chest_complete.webp' },
+          { thumb: '/ai_3d_pipeline/workflow_graph_clean_thumb.webp', full: '/ai_3d_pipeline/workflow_graph_clean.webp' },
+          { thumb: '/ai_3d_pipeline/comfyui_shape_cleanup_thumb.webp', full: '/ai_3d_pipeline/comfyui_shape_cleanup.webp' },
+        ]}
+      />
 
       {/* ===== 3. DENSO VEHICLE DRIVING ===== */}
       <ProjectSection
@@ -273,43 +296,58 @@ export default function Home() {
       </section>
 
       {/* ===== 8. WEAPONS, HERO PROPS & UE5 CINEMATICS ===== */}
-      <ProjectSection
-        bgClass="section-alt"
-        title="WEAPONS, HERO PROPS &amp; UE5 CINEMATICS"
-        subtitle="Hard-Surface Props, PBR Texturing &amp; Real-Time Sequences"
-        bullets={[
-          '3D Weapon & Hero Prop Assets: Modeled futuristic weapons and hard-surface props in Blender with clean topology, UV packing, and realistic PBR materials in Substance Painter.',
-          'ISRO Launch Recreation (UE5): Built a real-time rocket launch sequence in Unreal Engine 5 with atmospheric sky lighting, VFX, and dynamic camera motion.',
-          'Woods – Mathikettan Solai (UE5): Crafted a real-time environment showcase featuring character animation, lighting, and immersive environmental storytelling.',
-        ]}
-        image={`${WEEBLY_BASE}/uploads/1/4/8/4/148408434/screenshot-2024-12-17-182911.png`}
-        youtubeId="jPNUL_kHXDM"
-        galleryCols={3}
-        galleryImages={[
-          {
-            thumb: `${WEEBLY_BASE}/uploads/1/4/8/4/148408434/3-4.jpg`,
-            full: `${WEEBLY_BASE}/uploads/1/4/8/4/148408434/3-4_orig.jpg`,
-          },
-          {
-            thumb: `${WEEBLY_BASE}/uploads/1/4/8/4/148408434/1-6.jpg`,
-            full: `${WEEBLY_BASE}/uploads/1/4/8/4/148408434/1-6_orig.jpg`,
-          },
-          {
-            thumb: `${WEEBLY_BASE}/uploads/1/4/8/4/148408434/5.jpg`,
-            full: `${WEEBLY_BASE}/uploads/1/4/8/4/148408434/5_orig.jpg`,
-          },
-        ]}
-      />
-
-      {/* ===== WEAPONS & CINEMATICS extra video row ===== */}
-      <section className="section section-alt" style={{ paddingTop: 0 }}>
+      <section className="section section-alt project-section">
         <div className="container">
+          <RevealOnScroll>
+            <div className="project-block">
+              <div className="project-info">
+                <h3>WEAPONS, HERO PROPS &amp; UE5 CINEMATICS</h3>
+                <p className="project-subtitle">Hard-Surface Props, PBR Texturing &amp; Real-Time Sequences</p>
+                <ul>
+                  <li>3D Weapon &amp; Hero Prop Assets: Modeled futuristic weapons and hard-surface props in Blender with clean topology, UV packing, and realistic PBR materials in Substance Painter.</li>
+                  <li>ISRO Launch Recreation (UE5): Built a real-time rocket launch sequence in Unreal Engine 5 with atmospheric sky lighting, VFX, and dynamic camera motion.</li>
+                  <li>Woods – Mathikettan Solai (UE5): Crafted a real-time environment showcase featuring character animation, lighting, and immersive environmental storytelling.</li>
+                </ul>
+              </div>
+              <div className="project-image">
+                <LazyImage
+                  src={`${WEEBLY_BASE}/uploads/1/4/8/4/148408434/screenshot-2024-12-17-182911.png`}
+                  alt="WEAPONS, HERO PROPS & UE5 CINEMATICS"
+                />
+              </div>
+            </div>
+          </RevealOnScroll>
+
           <RevealOnScroll>
             <div className="media-row">
               <div>
+                <YouTubeEmbed videoId="jPNUL_kHXDM" />
+              </div>
+              <div>
                 <YouTubeEmbed videoId="qtHk8_H44FA" />
               </div>
-              <div></div>
+            </div>
+          </RevealOnScroll>
+
+          <RevealOnScroll>
+            <div style={{ marginTop: '30px' }}>
+              <ImageGallery
+                cols={3}
+                images={[
+                  {
+                    thumb: `${WEEBLY_BASE}/uploads/1/4/8/4/148408434/3-4.jpg`,
+                    full: `${WEEBLY_BASE}/uploads/1/4/8/4/148408434/3-4_orig.jpg`,
+                  },
+                  {
+                    thumb: `${WEEBLY_BASE}/uploads/1/4/8/4/148408434/1-6.jpg`,
+                    full: `${WEEBLY_BASE}/uploads/1/4/8/4/148408434/1-6_orig.jpg`,
+                  },
+                  {
+                    thumb: `${WEEBLY_BASE}/uploads/1/4/8/4/148408434/5.jpg`,
+                    full: `${WEEBLY_BASE}/uploads/1/4/8/4/148408434/5_orig.jpg`,
+                  },
+                ]}
+              />
             </div>
           </RevealOnScroll>
         </div>

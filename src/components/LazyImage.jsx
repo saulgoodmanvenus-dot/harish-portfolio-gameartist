@@ -7,6 +7,7 @@ export default function LazyImage({
   style = {},
   onClick,
   aspectRatio,
+  eager = false,
   ...props
 }) {
   const [loaded, setLoaded] = useState(false);
@@ -24,12 +25,13 @@ export default function LazyImage({
       onClick={onClick}
     >
       {!loaded && !error && <div className="lazy-image-skeleton" />}
-      
+
       {!error ? (
         <img
           src={src}
           alt={alt}
-          loading="lazy"
+          loading={eager ? 'eager' : 'lazy'}
+          fetchPriority={eager ? 'high' : 'auto'}
           decoding="async"
           onLoad={() => setLoaded(true)}
           onError={() => {
@@ -38,7 +40,7 @@ export default function LazyImage({
           }}
           style={{
             opacity: loaded ? 1 : 0,
-            transition: 'opacity 0.4s ease-in-out',
+            transition: 'opacity 0.16s ease-out',
             width: '100%',
             height: '100%',
             objectFit: style.objectFit || 'cover',
