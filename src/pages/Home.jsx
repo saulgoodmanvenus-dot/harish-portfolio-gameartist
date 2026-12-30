@@ -88,11 +88,11 @@ export default function Home() {
       <ProjectSection
         bgClass="section-alt"
         title="KADAMBAVANAM RESORT &amp; RESTAURANT (WIP)"
-        subtitle="Real-World Digital Twin — UE5 · Cesium · CAD Contours · PCG · AI Agents (1-Week Milestone)"
+        subtitle="Real-World Digital Twin — UE5 · Cesium · CAD Contours · PCG · AI Agents"
         bullets={[
           'Built a geo-referenced Digital Twin of Kadambavanam Resort & Restaurant (Madurai) in Unreal Engine 5, combining real-world Cesium terrain/surrounding Madurai hills with accurate CAD contour data for true site grading.',
           'Engineered modular UE5 Blueprint (BP) cottage and building systems paired with Procedural Content Generation (PCG) for rapid vegetation, tree, and landscape population across the resort campus.',
-          'Accelerated white-boxing, blockout layout, and PCG setup using AI Agents + Blender MCP, mixing on-site photography with architectural CAD drawings to reach this full campus milestone in 1 week.',
+          'Accelerated white-boxing, blockout layout, and PCG setup using AI Agents + Blender MCP, mixing on-site photography with architectural CAD drawings to build this full campus digital twin.',
           'Designed for real-time walkthroughs, stakeholder site reviews, and architectural visualization — with modular Blueprint and PCG assets structured for rapid iteration and scalable updates.',
         ]}
         image="/kadambavanam/00_hero_aerial_cottages.webp"
