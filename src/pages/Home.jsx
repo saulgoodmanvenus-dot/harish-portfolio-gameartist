@@ -84,9 +84,30 @@ export default function Home() {
         </div>
       </section>
 
-      {/* ===== 1. MADURAI 1658 ===== */}
+      {/* ===== 1. KADAMBAVANAM RESORT & RESTAURANT (WIP) ===== */}
       <ProjectSection
         bgClass="section-alt"
+        title="KADAMBAVANAM RESORT &amp; RESTAURANT (WIP)"
+        subtitle="Real-World Digital Twin — UE5 · Cesium · CAD Contours · PCG · AI Agents (1-Week Milestone)"
+        bullets={[
+          'Built a geo-referenced Digital Twin of Kadambavanam Resort & Restaurant (Madurai) in Unreal Engine 5, combining real-world Cesium terrain/surrounding Madurai hills with accurate CAD contour data for true site grading.',
+          'Engineered modular UE5 Blueprint (BP) cottage and building systems paired with Procedural Content Generation (PCG) for rapid vegetation, tree, and landscape population across the resort campus.',
+          'Accelerated white-boxing, blockout layout, and PCG setup using AI Agents + Blender MCP, mixing on-site photography with architectural CAD drawings to reach this full campus milestone in 1 week.',
+          'Designed for real-time walkthroughs, stakeholder site reviews, and architectural visualization — with modular Blueprint and PCG assets structured for rapid iteration and scalable updates.',
+        ]}
+        image="/kadambavanam/00_hero_aerial_cottages.webp"
+        galleryCols={2}
+        galleryImages={[
+          { thumb: '/kadambavanam/04_topdown_masterplan_thumb.webp', full: '/kadambavanam/04_topdown_masterplan.webp', alt: 'Top-down masterplan view' },
+          { thumb: '/kadambavanam/05_cad_dwg_thumb.webp', full: '/kadambavanam/05_cad_dwg.webp', alt: 'Actual AutoCAD DWG layout & contours' },
+          { thumb: '/kadambavanam/01_cottage_pathway_thumb.webp', full: '/kadambavanam/01_cottage_pathway.webp', alt: 'Eye-level cottage pathway' },
+          { thumb: '/kadambavanam/02_entrance_signage_thumb.webp', full: '/kadambavanam/02_entrance_signage.webp', alt: 'Kadambavanam entrance signage' },
+        ]}
+      />
+
+      {/* ===== 2. MADURAI 1658 ===== */}
+      <ProjectSection
+        bgClass="section-dark"
         title="MADURAI 1658 (UE5)"
         subtitle="Game-Ready Environment &amp; Character Pipeline – Unreal Engine 5.6"
         bullets={[
@@ -129,9 +150,9 @@ export default function Home() {
         ]}
       />
 
-      {/* ===== 2. DENSO VEHICLE DRIVING ===== */}
+      {/* ===== 3. DENSO VEHICLE DRIVING ===== */}
       <ProjectSection
-        bgClass="section-dark"
+        bgClass="section-alt"
         title="DENSO: VEHICLE DRIVING (5KM OPEN WORLD)"
         subtitle="5 km Open-World Car &amp; Bike Driving — PCVR &amp; Desktop"
         bullets={[
@@ -163,9 +184,9 @@ export default function Home() {
         ]}
       />
 
-      {/* ===== 3. AI-TO-3D PRODUCTION PIPELINE (COMFYUI) ===== */}
+      {/* ===== 4. AI-TO-3D PRODUCTION PIPELINE (COMFYUI) ===== */}
       <ProjectSection
-        bgClass="section-alt"
+        bgClass="section-darker"
         title="AI-TO-3D PRODUCTION PIPELINE (COMFYUI)"
         subtitle="Reusable Local Workflow: Single Concept → Game-Ready PBR Assets (Hunyuan3D + Custom Python Nodes)"
         bullets={[
@@ -184,9 +205,9 @@ export default function Home() {
         ]}
       />
 
-      {/* ===== 4. UNITY SHADERS ===== */}
+      {/* ===== 5. UNITY SHADERS ===== */}
       <ProjectSection
-        bgClass="section-darker"
+        bgClass="section-dark"
         title="UNITY SHADERS"
         subtitle="Procedural vs Image Textures – Unity Visual Shader"
         bullets={[
@@ -212,8 +233,8 @@ export default function Home() {
         ]}
       />
 
-      {/* ===== 5. AUTISM VR + RESEARCH ===== */}
-      <section className="section section-dark project-section">
+      {/* ===== 6. AUTISM VR + RESEARCH ===== */}
+      <section className="section section-alt project-section">
         <div className="container">
           <RevealOnScroll>
             <div className="project-block">
