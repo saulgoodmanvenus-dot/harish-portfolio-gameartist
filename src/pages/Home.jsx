@@ -383,12 +383,15 @@ export default function Home() {
           </RevealOnScroll>
 
           <RevealOnScroll>
-            <div className="media-row">
+            <div className="media-row media-row-3">
               <div>
                 <YouTubeEmbed videoId="jPNUL_kHXDM" />
               </div>
               <div>
                 <YouTubeEmbed videoId="qtHk8_H44FA" />
+              </div>
+              <div>
+                <YouTubeEmbed videoId="vbzdpo2OK5o" />
               </div>
             </div>
           </RevealOnScroll>

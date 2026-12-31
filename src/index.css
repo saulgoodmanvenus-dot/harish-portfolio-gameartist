@@ -649,6 +649,10 @@ h6 {
   margin-top: 30px;
 }
 
+.media-row.media-row-3 {
+  grid-template-columns: repeat(3, 1fr);
+}
+
 .media-row.single-media,
 .media-row:has(> :only-child) {
   grid-template-columns: 1fr;
@@ -1323,7 +1327,8 @@ h6 {
     gap: 24px;
   }
 
-  .media-row {
+  .media-row,
+  .media-row.media-row-3 {
     grid-template-columns: 1fr;
   }
 
