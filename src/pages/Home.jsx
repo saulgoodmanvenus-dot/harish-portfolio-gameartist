@@ -63,12 +63,6 @@ export default function Home() {
             <p className="about-text">
               3D Game Artist with 5 years of hands-on experience shipping game-ready characters, props, and real-time environments in Unity (URP/HDRP) and Unreal Engine 5. Expert in the complete game art pipeline — blockout to final in-engine implementation, PBR texturing, procedural materials, shader authoring, character integration, and cinematic sequencing — with a proven track record of optimizing for constrained mobile and standalone hardware.
             </p>
-            <div style={{ display: 'flex', gap: '24px', justifyContent: 'center', flexWrap: 'wrap', marginTop: '32px', textAlign: 'center' }}>
-              <div><strong style={{ fontSize: '1.6rem' }}>72+ FPS</strong><br />Standalone Quest 3</div>
-              <div><strong style={{ fontSize: '1.6rem' }}>60%</strong><br />Package size reduction</div>
-              <div><strong style={{ fontSize: '1.6rem' }}>5 km</strong><br />Real-time city simulation</div>
-              <div><strong style={{ fontSize: '1.6rem' }}>2×2 km</strong><br />UE5.6 historical world</div>
-            </div>
           </RevealOnScroll>
         </div>
       </section>
