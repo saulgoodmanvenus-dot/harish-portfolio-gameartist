@@ -94,7 +94,7 @@ export default function Home() {
         galleryImages={[
           { thumb: '/kadambavanam/04_topdown_masterplan_thumb.webp', full: '/kadambavanam/04_topdown_masterplan.webp', alt: 'UE5 top-down masterplan view' },
           { thumb: '/kadambavanam/01_cottage_pathway_thumb.webp', full: '/kadambavanam/01_cottage_pathway.webp', alt: 'UE5 modular cottages and pathway' },
-          { thumb: '/kadambavanam/02_entrance_signage_thumb.webp', full: '/kadambavanam/02_entrance_signage.webp', alt: 'UE5 Kadambavanam entrance signage' },
+          { thumb: '/kadambavanam/03_parking_arrival_thumb.webp', full: '/kadambavanam/03_parking_arrival.webp', alt: 'UE5 Kadambavanam parking and arrival area' },
           { thumb: '/kadambavanam/05_cad_dwg_thumb.webp', full: '/kadambavanam/05_cad_dwg.webp', alt: 'AutoCAD site layout & contours' },
           { thumb: '/kadambavanam/06_source_contours_sheet_thumb.webp', full: '/kadambavanam/06_source_contours_sheet.webp', alt: 'Elevation & terrain sources' },
           { thumb: '/kadambavanam/07_site_photos_collage_thumb.webp', full: '/kadambavanam/07_site_photos_collage.webp', alt: 'Actual site photography' },
